@@ -19,7 +19,7 @@ int	ft_str_is_printable(char *str)
 	temp = 0;
 	while (str[i] != '\0')
 	{
-		if (str[i] < 33 || str[i] > 126 || str[i] == ' ')
+		if (str[i] < 32 || str[i] > 126)
 			return (temp);
 		i++;
 	}
@@ -30,7 +30,7 @@ int	ft_str_is_printable(char *str)
 int main(void)
 {
     char str[] = "~";
-    char str2[] = "Hello123";
+    char str2[] = "Hello\0123";
     char str3[] = "HELLO";
     int res = ft_str_is_printable(str);
     int res2 = ft_str_is_printable(str2);
