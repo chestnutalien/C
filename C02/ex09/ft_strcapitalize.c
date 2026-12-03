@@ -12,7 +12,7 @@
 
 int	ft_isalnum(char c)
 {
-	if (c >= 'a' && c < 'z')
+	if (c >= 'a' && c <= 'z')
 		return (1);
 	else if (c >= 'A' && c <= 'Z')
 		return (1);
@@ -24,14 +24,14 @@ int	ft_isalnum(char c)
 
 char	ft_strupcase(char c)
 {
-	if (c > 'a' && c < 'z')
+	if (c => 'a' && c <= 'z')
 		c = c - 32;
 	return (c);
 }
 
 char	ft_strlowcase(char c)
 {
-	if (c > 'A' && c < 'Z')
+	if (c => 'A' && c <= 'Z')
 		c = c + 32;
 	return (c);
 }
