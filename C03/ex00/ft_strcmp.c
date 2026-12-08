@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ancibore <ancibore@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ancibore <ancibore@student.42warsaw.pl>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 20:49:41 by ancibore          #+#    #+#             */
-/*   Updated: 2026/12/02 14:17:42 by ancibore         ###   ########.fr       */
+/*   Created: 2026/12/05 21:22:56 by ancibore          #+#    #+#             */
+/*   Updated: 2026/12/05 22:39:43 by ancibore         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,8 +33,8 @@ int	ft_strcmp(char *s1, char *s2)
 #include <stdio.h>
 int main(void)
 {
-	char str1[] = "Hello";
-	char str2[] = "hello";
+	char str1[] = "";
+	char str2[] = "\0";
 	ft_strcmp(str1, str2);
 	printf("My make: %d \n", ft_strcmp(str1, str2));
 	printf("Built-in: %d", strcmp(str1, str2));
